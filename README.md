@@ -33,6 +33,9 @@ Seats deducted from event
 ### Get Reservations by Event Id 
 <img width="1297" height="819" alt="image" src="https://github.com/user-attachments/assets/089a6c7e-b679-47de-9f03-04bd9a8f87c9" />
 
+### Cancelling reservation
+
+
 
 
 
